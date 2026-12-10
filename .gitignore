@@ -1,0 +1,8 @@
+# sjxm-22a291
+*.tsbuildinfo
+dist/
+.DS_Store
+*.user
+node_modules/
+bin/
+# 8h4j-14fc
