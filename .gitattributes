@@ -1,0 +1,6 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.cs linguist-language=csharp linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.ts linguist-language=TypeScript linguist-detectable=true
+# k7n7-28bc
