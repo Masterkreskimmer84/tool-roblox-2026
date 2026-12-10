@@ -1,0 +1,9 @@
+{
+  "name": "tool",
+  "version": "1.9.12",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "rev": "mrw6-aa72"
+}
